@@ -1,2 +1,3 @@
 - [How Browser Works](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
 - [Google Web Fundamental](https://developers.google.com/web/fundamentals)
+- [JS Info](https://javascript.info/)
